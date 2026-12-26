@@ -32,9 +32,31 @@ Soy **Ingeniero de Sistemas** de la Universidad Industrial de Santander (UIS), c
 
 ## ⭐ Proyectos
 
+### 🔬 [Clasificación de lesiones de cáncer de próstata con grafos en MRI — Trabajo de grado](https://noesis.uis.edu.co/handle/20.500.14071/48813)
+> Desarrollo junto a un equipo, bajo dirección académica, de un **pipeline de redes neuronales de grafos (GAT)** que clasifica lesiones de cáncer de próstata clínicamente significativas en resonancia magnética biparamétrica, integrando el contexto perilesional. — Grupo de investigación BIVL2AB (UIS)
+
+- 🧬 Preparación de datos de imagen de **1.500 estudios PI-CAI** (remuestreo, recorte, normalización min-max).
+- 🔲 Segmentación de regiones con **superpíxeles SLIC** y extracción de características radiómicas de primer orden por región y secuencia.
+- 🕸️ Integración de regiones en un **grafo** para clasificación con Graph Attention Networks (GAT).
+
+`Tecnologías:` Python · Deep Learning · GNN (GAT) · Procesamiento de imágenes médicas
+
+---
+
+### 📚 [ResearchAI — Asistente inteligente de investigación](https://github.com/ing-pedro-748/ResearchAI)
+> Aplicación basada en **LLMs y arquitectura RAG** para consultar, comparar y analizar documentos científicos en PDF, generando respuestas fundamentadas con referencias de página.
+
+- 🔎 Implementación de **recuperación híbrida** que combina búsqueda semántica y léxica (ChromaDB + BM25 + Reciprocal Rank Fusion).
+- 🤖 Desarrollo de **agentes de investigación con LangGraph**, backend en FastAPI e interfaz en Streamlit.
+- 📐 Evaluación del sistema con métricas de recuperación (**Precision@K, Recall@K, MRR**) y pruebas automatizadas.
+
+`Tecnologías:` Python · LangChain · LangGraph · ChromaDB · BM25 · FastAPI · Streamlit
+
+---
+
 ### ⚡ [Industrial IoT Predictive Maintenance Platform](https://github.com/ing-pedro-748/Industrial_IoT_Predictive_Maintenance_Platform)
 
-> 🔬 **Proyecto individual** — Plataforma end-to-end de **detección de anomalías en turbinas eólicas** sobre datos SCADA reales (dataset CARE to Compare V6), con ingesta de datos, procesamiento en tiempo real, Data Lake, MLOps y analítica operativa para identificar comportamientos anómalos y apoyar decisiones de mantenimiento basadas en datos.
+> 🔬 Plataforma end-to-end de **detección de anomalías en turbinas eólicas** sobre datos SCADA reales (dataset CARE to Compare V6), con ingesta de datos, procesamiento en tiempo real, Data Lake, MLOps y analítica operativa para identificar comportamientos anómalos y apoyar decisiones de mantenimiento basadas en datos.
 
 El objetivo es aprender el comportamiento operacional normal de cada turbina e identificar **desviaciones tempranas**, evitando fugas de información y manteniendo el dataset original inmutable.
 
@@ -53,25 +75,6 @@ El objetivo es aprender el comportamiento operacional normal de cada turbina e i
 
 `Tecnologías:` Python · Pandas · NumPy · Apache Spark · Apache Kafka · Apache Airflow · MLflow · FastAPI · Docker · scikit-learn · Snowflake · DuckDB · Power BI · Pytest
 
----
-
-### 📚 ResearchAI — Asistente inteligente de investigación
-> Aplicación basada en **LLMs y arquitectura RAG** para consultar, comparar y analizar documentos científicos en PDF, generando respuestas fundamentadas con referencias de página.
-
-- 🔎 Implementación de **recuperación híbrida** que combina búsqueda semántica y léxica (ChromaDB + BM25 + Reciprocal Rank Fusion).
-- 🤖 Desarrollo de **agentes de investigación con LangGraph**, backend en FastAPI e interfaz en Streamlit.
-- 📐 Evaluación del sistema con métricas de recuperación (**Precision@K, Recall@K, MRR**) y pruebas automatizadas.
-
-`Tecnologías:` Python · LangChain · LangGraph · ChromaDB · BM25 · FastAPI · Streamlit
-
-### 🔬 Clasificación de lesiones de cáncer de próstata con grafos en MRI — Trabajo de grado
-> Desarrollo junto a un equipo, bajo dirección académica, de un **pipeline de redes neuronales de grafos (GAT)** que clasifica lesiones de cáncer de próstata clínicamente significativas en resonancia magnética biparamétrica, integrando el contexto perilesional. — Grupo de investigación BIVL2AB (UIS)
-
-- 🧬 Preparación de datos de imagen de **1.500 estudios PI-CAI** (remuestreo, recorte, normalización min-max).
-- 🔲 Segmentación de regiones con **superpíxeles SLIC** y extracción de características radiómicas de primer orden por región y secuencia.
-- 🕸️ Integración de regiones en un **grafo** para clasificación con Graph Attention Networks (GAT).
-
-`Tecnologías:` Python · Deep Learning · GNN (GAT) · Procesamiento de imágenes médicas
 
 ---
 
