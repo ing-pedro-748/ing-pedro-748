@@ -1,24 +1,24 @@
-&lt;!-- Encabezado --&gt;
-&lt;h1 align="center"&gt;¡Hola! 👋 Soy Pedro Julian Tavera Cortez&lt;/h1&gt;
-&lt;h3 align="center"&gt;Ingeniero de Sistemas | Machine Learning · Inteligencia Artificial · Ingeniería de Datos&lt;/h3&gt;
+<!-- Encabezado -->
+<h1 align="center">¡Hola! 👋 Soy Pedro Julian Tavera Cortez</h1>
+<h3 align="center">Ingeniero de Sistemas | Machine Learning · Inteligencia Artificial · Ingeniería de Datos</h3>
 
-&lt;p align="center"&gt;
-  &lt;a href="https://github.com/ing-pedro-748"&gt;
-    &lt;img src="https://img.shields.io/badge/GitHub-ing--pedro--748-181717?style=for-the-badge&logo=github" alt="GitHub"&gt;
-  &lt;/a&gt;
-  &lt;a href="https://www.linkedin.com/in/pedrotavera"&gt;
-    &lt;img src="https://img.shields.io/badge/LinkedIn-Pedro--Tavera-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn"&gt;
-  &lt;/a&gt;
-  &lt;!-- ✏️ Agrega tu correo si quieres --&gt;
-  &lt;a href="mailto:ptavera748@gmail.com"&gt;
-    &lt;img src="https://img.shields.io/badge/Email-Contáctame-EA4335?style=for-the-badge&logo=gmail" alt="Email"&gt;
-  &lt;/a&gt;
-&lt;/p&gt;
+<p align="center">
+  <a href="https://github.com/ing-pedro-748">
+    <img src="https://img.shields.io/badge/GitHub-ing--pedro--748-181717?style=for-the-badge&logo=github" alt="GitHub">
+  </a>
+  <a href="https://www.linkedin.com/in/pedrotavera">
+    <img src="https://img.shields.io/badge/LinkedIn-Pedro--Tavera-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn">
+  </a>
+  <!-- ✏️ Agrega tu correo si quieres -->
+  <a href="mailto:ptavera748@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contáctame-EA4335?style=for-the-badge&logo=gmail" alt="Email">
+  </a>
+</p>
 
-&lt;p align="center"&gt;
-  &lt;img src="https://img.shields.io/badge/Español-Nativo-2E7D32?style=for-the-badge" alt="Español"&gt;
-  &lt;img src="https://img.shields.io/badge/Inglés-B2-1565C0?style=for-the-badge" alt="Inglés B2"&gt;
-&lt;/p&gt;
+<p align="center">
+  <img src="https://img.shields.io/badge/Español-Nativo-2E7D32?style=for-the-badge" alt="Español">
+  <img src="https://img.shields.io/badge/Inglés-B2-1565C0?style=for-the-badge" alt="Inglés B2">
+</p>
 
 ---
 
@@ -38,7 +38,7 @@ Soy **Ingeniero de Sistemas** de la Universidad Industrial de Santander (UIS), c
 
 ### ⚡ [Industrial IoT Predictive Maintenance Platform](https://github.com/ing-pedro-748/Industrial_IoT_Predictive_Maintenance_Platform)
 
-&gt; 🔬 **Proyecto individual** — Plataforma end-to-end de **detección de anomalías en turbinas eólicas** sobre datos SCADA reales (dataset CARE to Compare V6), con ingesta de datos, procesamiento en tiempo real, Data Lake, MLOps y analítica operativa para identificar comportamientos anómalos y apoyar decisiones de mantenimiento basadas en datos.
+> 🔬 **Proyecto individual** — Plataforma end-to-end de **detección de anomalías en turbinas eólicas** sobre datos SCADA reales (dataset CARE to Compare V6), con ingesta de datos, procesamiento en tiempo real, Data Lake, MLOps y analítica operativa para identificar comportamientos anómalos y apoyar decisiones de mantenimiento basadas en datos.
 
 El objetivo es aprender el comportamiento operacional normal de cada turbina e identificar **desviaciones tempranas**, evitando fugas de información y manteniendo el dataset original inmutable.
 
@@ -60,7 +60,7 @@ El objetivo es aprender el comportamiento operacional normal de cada turbina e i
 ---
 
 ### 📚 ResearchAI — Asistente inteligente de investigación
-&gt; Aplicación basada en **LLMs y arquitectura RAG** para consultar, comparar y analizar documentos científicos en PDF, generando respuestas fundamentadas con referencias de página.
+> Aplicación basada en **LLMs y arquitectura RAG** para consultar, comparar y analizar documentos científicos en PDF, generando respuestas fundamentadas con referencias de página.
 
 - 🔎 Implementación de **recuperación híbrida** que combina búsqueda semántica y léxica (ChromaDB + BM25 + Reciprocal Rank Fusion).
 - 🤖 Desarrollo de **agentes de investigación con LangGraph**, backend en FastAPI e interfaz en Streamlit.
@@ -69,7 +69,7 @@ El objetivo es aprender el comportamiento operacional normal de cada turbina e i
 `Tecnologías:` Python · LangChain · LangGraph · ChromaDB · BM25 · FastAPI · Streamlit
 
 ### 🔬 Clasificación de lesiones de cáncer de próstata con grafos en MRI — Trabajo de grado
-&gt; Desarrollo junto a un equipo, bajo dirección académica, de un **pipeline de redes neuronales de grafos (GAT)** que clasifica lesiones de cáncer de próstata clínicamente significativas en resonancia magnética biparamétrica, integrando el contexto perilesional. — Grupo de investigación BIVL2AB (UIS)
+> Desarrollo junto a un equipo, bajo dirección académica, de un **pipeline de redes neuronales de grafos (GAT)** que clasifica lesiones de cáncer de próstata clínicamente significativas en resonancia magnética biparamétrica, integrando el contexto perilesional. — Grupo de investigación BIVL2AB (UIS)
 
 - 🧬 Preparación de datos de imagen de **1.500 estudios PI-CAI** (remuestreo, recorte, normalización min-max).
 - 🔲 Segmentación de regiones con **superpíxeles SLIC** y extracción de características radiómicas de primer orden por región y secuencia.
@@ -117,24 +117,24 @@ El objetivo es aprender el comportamiento operacional normal de cada turbina e i
 
 ## 📈 GitHub Stats
 
-&lt;p align="center"&gt;
-  &lt;img src="https://github-stats-extended.vercel.app/api?username=ing-pedro-748&show_icons=true&theme=tokyonight&hide_border=true" alt="Estadísticas de GitHub"&gt;
-&lt;/p&gt;
+<p align="center">
+  <img src="https://github-stats-extended.vercel.app/api?username=ing-pedro-748&show_icons=true&theme=tokyonight&hide_border=true" alt="Estadísticas de GitHub">
+</p>
 
-&lt;p align="center"&gt;
-  &lt;img src="https://github-stats-extended.vercel.app/api/top-langs/?username=ing-pedro-748&layout=compact&theme=tokyonight&hide_border=true" alt="Lenguajes más usados"&gt;
-&lt;/p&gt;
+<p align="center">
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=ing-pedro-748&layout=compact&theme=tokyonight&hide_border=true" alt="Lenguajes más usados">
+</p>
 
 ---
 
 ## 📫 Conecta conmigo
 
-&lt;p align="center"&gt;
-  💼 ¿Buscas a alguien que convierta datos en decisiones inteligentes? &lt;b&gt;¡Hablemos!&lt;/b&gt;&lt;br&gt;&lt;br&gt;
-  &lt;a href="https://github.com/ing-pedro-748"&gt;&lt;img src="https://img.shields.io/badge/GitHub-@ing--pedro--748-181717?style=for-the-badge&logo=github"&gt;&lt;/a&gt;
-  &lt;a href="https://www.linkedin.com/in/pedrotavera"&gt;&lt;img src="https://img.shields.io/badge/LinkedIn-Pedro--Tavera-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn"&gt;&lt;/a&gt;
-&lt;/p&gt;
+<p align="center">
+  💼 ¿Buscas a alguien que convierta datos en decisiones inteligentes? <b>¡Hablemos!</b><br><br>
+  <a href="https://github.com/ing-pedro-748"><img src="https://img.shields.io/badge/GitHub-@ing--pedro--748-181717?style=for-the-badge&logo=github"></a>
+  <a href="https://www.linkedin.com/in/pedrotavera"><img src="https://img.shields.io/badge/LinkedIn-Pedro--Tavera-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn"></a>
+</p>
 
-&lt;p align="center"&gt;
-  &lt;i&gt;"Los datos bien procesados cuentan la historia antes de que ocurra."&lt;/i&gt; 📊
-&lt;/p&gt;
+<p align="center">
+  <i>"Los datos bien procesados cuentan la historia antes de que ocurra."</i> 📊
+</p>
