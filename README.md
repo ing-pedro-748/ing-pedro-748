@@ -9,10 +9,6 @@
   <a href="https://www.linkedin.com/in/pedrotavera">
     <img src="https://img.shields.io/badge/LinkedIn-Pedro--Tavera-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn">
   </a>
-  <!-- ✏️ Agrega tu correo si quieres -->
-  <a href="mailto:ptavera748@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contáctame-EA4335?style=for-the-badge&logo=gmail" alt="Email">
-  </a>
 </p>
 
 <p align="center">
